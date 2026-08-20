@@ -1,5 +1,5 @@
 // Service Worker version
-const CACHE_VERSION = '1.0.1';
+const CACHE_VERSION = '1.0.2';
 const CACHE_NAME = `mirror-therapy-v${CACHE_VERSION}`;
 const RUNTIME_CACHE = 'runtime-cache';
 
